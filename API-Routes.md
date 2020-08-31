@@ -7,7 +7,7 @@
 | GET | /signin | Sign in form |
 | GET | /signup | Sign up form |
 | GET | /about/product | about page|
-| GET | /<username>| user details and transaction history |
+| GET | /:username| user details and transaction history |
 | GET | /transaction| show form to create a new transaction |
 
 
@@ -24,5 +24,5 @@
 | POST | /logout | log user out |
 | POST | /transaction | create new transaction|
 | POST | /comment| create new comment|
-| PATCH | /user/<id> | Update user details |
-| DELETE | /user/<id> | Destroy user |
+| PATCH | /user/:id | Update user details |
+| DELETE | /user/:id | Destroy user |
