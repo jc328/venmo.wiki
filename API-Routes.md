@@ -22,7 +22,8 @@
 | POST | /signin | log user in to their account |
 | POST | /signup | create user and sign them in |
 | POST | /logout | log user out |
-| POST | /transaction | create new transaction|
+| POST | /transaction/pay | create new debit transaction|
+| POST | /transaction/request | create new credit transaction|
 | POST | /comment| create new comment|
 | PATCH | /user/:id | Update user details |
 | DELETE | /user/:id | Destroy user |
